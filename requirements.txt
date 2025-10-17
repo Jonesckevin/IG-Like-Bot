@@ -1,0 +1,5 @@
+instagrapi>=2.1.2
+Pillow>=10.3.0
+PyQt5>=5.15.10
+tomli-w>=1.0.0
+tomli>=2.0.1

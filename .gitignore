@@ -1,0 +1,16 @@
+# Config files with credentials
+credentials.toml
+sessions/
+archive_files/
+**.toml
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+
+# Virtual environments & IDE
+.venv/
+venv/
+.vscode/
